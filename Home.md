@@ -9,6 +9,9 @@ Download Oracle Linux Server and Install VM box
 
 <img width="1352" height="1082" alt="image" src="https://github.com/user-attachments/assets/09a61f54-9632-4ae3-adfa-e8b8eb8a3d81" />
 
+<img width="1621" height="1042" alt="image" src="https://github.com/user-attachments/assets/672da0fa-134a-49b2-beeb-e00b3105e073" />
+
+
 
 
 
